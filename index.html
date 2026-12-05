@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!-- ============================================================
+       МЕТА-ИНФОРМАЦИЯ
+  ============================================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Профессиональная косметология и массаж в Воронеже. Марина Алёхина: чистка лица, пилинги, уходы, антицеллюлитный и детский массаж. Запись по телефону +7 (958) 735-71-87.">
+  <meta name="keywords" content="косметолог Воронеж, массаж Воронеж, чистка лица, пилинг, антицеллюлитный массаж, детский массаж, VaLaMa, Марина Алёхина">
+  <meta name="author" content="Марина Алёхина">
+  
+  <!-- SEO: Open Graph (для красивых ссылок в Telegram и ВКонтакте) -->
+  <meta property="og:title" content="VaLaMa — Косметология и массаж в Воронеже">
+  <meta property="og:description" content="Индивидуальный подход в эстетической косметологии и телесном массаже. Помогаю коже сиять, а телу — чувствовать лёгкость.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+
+  <title>VaLaMa — Косметология и массаж в Воронеже | Марина Алёхина</title>
+      <!-- Иконка вкладки браузера (Favicon) с тремя линиями -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' 
+  viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%233E4A3D'/%3E%3Ctext x='50' y='45' text-
+  anchor='middle' font-family='Arial, sans-serif' font-size='22' font-weight='bold' fill='%23F7F2EC'%3EV%C2%B7L%C2%B7M%3C
+  /text%3E%3Cpath d='M 32 58 Q 50 48 68 58' stroke='%23D9B8B0' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath 
+  d='M 22 72 Q 50 58 78 72' stroke='%23C9A96E' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M 12 86 Q 50 68 88 86' 
+  stroke='%23F7F2EC' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- SEO: Микроразметка Schema.org (LocalBusiness) для поисковиков -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "VaLaMa — Косметология и массаж",
+    "description": "Косметология и массаж в Воронеже. Индивидуальный подход.",
+    "telephone": "+79587357187",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Пеше-Стрелецкая, 115",
+      "addressLocality": "Воронеж",
+      "addressCountry": "RU"
+    },
+    "priceRange": "1500-3000 RUB"
+  }
+  </script>
+
+  <!-- ============================================================
+       ШРИФТЫ GOOGLE FONTS
+  ============================================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       ПЕРЕМЕННЫЕ
+    ============================================================= */
+    :root {
+      --cream:        #F7F2EC;
+      --white:        #FFFFFF;
+      --sage-light:   #E8EDE5;
+      --sage-dark:    #3E4A3D;
+      --pink:         #D9B8B0;
+      --pink-dark:    #C4A09A;
+      --gold:         #C9A96E;
+      --text:         #3E4A3D;
+      --text-light:   #6B6B5E;
+      --shadow:       0 4px 20px rgba(62, 74, 61, 0.08);
+      --shadow-hover: 0 8px 30px rgba(62, 74, 61, 0.15);
+      --font-heading: 'Cormorant', Georgia, serif;
+      --font-body:    'Inter', Arial, sans-serif;
+    }
+
+    /* ============================================================
+       БАЗОВЫЕ СБРОСЫ
+    ============================================================= */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+    section { scroll-margin-top: 90px; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      color: var(--sage-dark);
+      line-height: 1.2;
+    }
+
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+    h3 { font-size: 1.35rem; }
+
+    a { color: var(--sage-dark); text-decoration: none; transition: color .2s; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section { padding: 90px 0; }
+    .section--alt { background: var(--sage-light); }
+
+    .section__title { text-align: center; margin-bottom: 12px; }
+    .section__subtitle {
+      text-align: center;
+      color: var(--text-light);
+      max-width: 640px;
+      margin: 0 auto 48px;
+    }
+    .section__title::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 16px auto 0;
+    }
+
+    /* ============================================================
+       КНОПКИ
+    ============================================================= */
+    .btn {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: 15px;
+      letter-spacing: .3px;
+      cursor: pointer;
+      border: none;
+      transition: all .25s ease;
+      text-align: center;
+    }
+    .btn--primary { background: var(--pink); color: var(--sage-dark); }
+    .btn--primary:hover {
+      background: var(--pink-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+    .btn--outline {
+      background: transparent;
+      color: var(--sage-dark);
+      border: 1.5px solid var(--sage-dark);
+    }
+    .btn--outline:hover { background: var(--sage-dark); color: var(--cream); }
+
+    /* ============================================================
+       ШАПКА
+    ============================================================= */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(247, 242, 236, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(62, 74, 61, 0.08);
+    }
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 24px;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo__icon { flex-shrink: 0; }
+    .logo__text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .logo__name {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--sage-dark);
+      letter-spacing: 1px;
+    }
+    .logo__tagline {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--text-light);
+      margin-top: 5px;
+    }
+
+    .nav { display: flex; gap: 32px; }
+    .nav a {
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--sage-dark);
+      position: relative;
+      padding: 6px 0;
+    }
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 0; height: 1.5px;
+      background: var(--gold);
+      transition: width .3s ease;
+    }
+    .nav a:hover::after { width: 100%; }
+
+    .burger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .burger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--sage-dark);
+      transition: all .3s ease;
+      border-radius: 2px;
+    }
+    .burger.is-active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger.is-active span:nth-child(2) { opacity: 0; }
+    .burger.is-active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ============================================================
+       HERO
+    ============================================================= */
+    .hero {
+      padding: 80px 0 100px;
+      background: linear-gradient(180deg, var(--cream) 0%, var(--sage-light) 100%);
+    }
+    .hero__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .hero__label {
+      display: inline-block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+    .hero__title { margin-bottom: 24px; }
+    .hero__text {
+      font-size: 17px;
+      color: var(--text-light);
+      margin-bottom: 36px;
+      max-width: 480px;
+    }
+    .hero__actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+    .placeholder-img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(135deg, var(--pink) 0%, var(--pink-dark) 100%);
+      border-radius: 200px 200px 20px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-size: 14px;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .placeholder-img::before {
+      content: "";
+      position: absolute;
+      inset: 20px;
+      border: 1.5px dashed rgba(255,255,255,.5);
+      border-radius: inherit;
+    }
+    .placeholder-img--square { aspect-ratio: 1 / 1; border-radius: 20px; }
+
+    /* ============================================================
+       О НАС
+    ============================================================= */
+    .about__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about__text p {
+      margin-bottom: 18px;
+      color: var(--text-light);
+    }
+    .about__text p:first-child {
+      font-size: 18px;
+      color: var(--text);
+    }
+    .about__features {
+      list-style: none;
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .about__features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+    }
+    .about__features li::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 14px;
+      line-height: 1.6;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       УСЛУГИ
+    ============================================================= */
+    .services__group { margin-bottom: 50px; }
+    .services__group:last-child { margin-bottom: 0; }
+    .services__group-title {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      color: var(--sage-dark);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .services__group-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--gold);
+      opacity: .5;
+    }
+    .services__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+      transition: transform .25s, box-shadow .25s;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(201, 169, 110, .15);
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+    .service-card__name {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--sage-dark);
+      margin-bottom: 10px;
+    }
+    .service-card__desc {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .service-card__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 16px;
+      border-top: 1px dashed rgba(62, 74, 61, .15);
+    }
+    .service-card__price {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+    .service-card__time { font-size: 13px; color: var(--text-light); }
+
+    /* ============================================================
+       ОТЗЫВЫ
+    ============================================================= */
+    .reviews__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .review-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      position: relative;
+      border: 1px solid rgba(201, 169, 110, .15);
+    }
+    .review-card::before {
+      content: "“";
+      position: absolute;
+      top: 10px;
+      right: 24px;
+      font-family: var(--font-heading);
+      font-size: 80px;
+      line-height: 1;
+      color: var(--pink);
+      opacity: .5;
+    }
+    .review-card__text {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 20px;
+      position: relative;
+      z-index: 1;
+      font-style: italic;
+    }
+    .review-card__author {
+      font-weight: 500;
+      color: var(--sage-dark);
+      font-size: 15px;
+    }
+    .review-card__source {
+      font-size: 13px;
+      color: var(--text-light);
+      margin-top: 4px;
+    }
+
+    /* ============================================================
+       КОНТАКТЫ
+    ============================================================= */
+    .contacts__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+    }
+    .contacts__item { margin-bottom: 28px; }
+    .contacts__label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    .contacts__value {
+      font-size: 1.15rem;
+      color: var(--sage-dark);
+      font-weight: 500;
+    }
+    .contacts__value a { color: var(--sage-dark); }
+    .contacts__value a:hover { color: var(--gold); }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .socials a {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 20px;
+      background: var(--white);
+      border-radius: 40px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--sage-dark);
+      border: 1px solid rgba(62, 74, 61, .1);
+      transition: all .2s;
+    }
+    .socials a:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+      transform: translateY(-2px);
+    }
+
+    .map-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: var(--sage-light);
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-light);
+      font-size: 14px;
+      text-align: center;
+      padding: 20px;
+      border: 1.5px dashed rgba(62, 74, 61, .2);
+    }
+    .map-placeholder__icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+      opacity: .4;
+    }
+
+    /* ============================================================
+       ПОДВАЛ
+    ============================================================= */
+    .footer {
+      background: var(--sage-dark);
+      color: var(--cream);
+      padding: 50px 0 30px;
+    }
+    .footer__inner {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer .logo__name { color: var(--cream); }
+    .footer .logo__tagline { color: rgba(247, 242, 236, .6); }
+    .footer__desc {
+      color: rgba(247, 242, 236, .7);
+      font-size: 14px;
+      margin-top: 16px;
+      max-width: 320px;
+    }
+    .footer h4 {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold);
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+    .footer ul { list-style: none; }
+    .footer ul li { margin-bottom: 10px; }
+    .footer a { color: rgba(247, 242, 236, .8); font-size: 14px; }
+    .footer a:hover { color: var(--gold); }
+    .footer__bottom {
+      border-top: 1px solid rgba(247, 242, 236, .15);
+      padding-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: rgba(247, 242, 236, .5);
+    }
+
+    /* ============================================================
+       КНОПКА НАВЕРХ
+    ============================================================= */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: var(--pink);
+      color: var(--sage-dark);
+      border: none;
+      border-radius: 50%;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transition: all .3s ease;
+      z-index: 99;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-to-top:hover {
+      background: var(--pink-dark);
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+    @media (max-width: 480px) {
+      .back-to-top { bottom: 20px; right: 20px; width: 44px; height: 44px; font-size: 20px; }
+    }
+
+    /* ============================================================
+       АДАПТИВНОСТЬ
+    ============================================================= */
+    @media (max-width: 900px) {
+      .section { padding: 70px 0; }
+      .hero__inner, .about__inner, .contacts__inner {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .hero__inner { gap: 30px; }
+      .hero__visual { order: -1; }
+      .placeholder-img { max-width: 340px; margin: 0 auto; }
+      .footer__inner { grid-template-columns: 1fr 1fr; }
+      .footer__inner > :first-child { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 720px) {
+      .burger { display: flex; }
+      .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--cream);
+        flex-direction: column;
+        gap: 0;
+        padding: 10px 24px 20px;
+        box-shadow: var(--shadow);
+        border-bottom: 1px solid rgba(62,74,61,.08);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all .3s ease;
+      }
+      .nav.is-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+      .nav a {
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(62,74,61,.06);
+        font-size: 16px;
+      }
+      .nav a:last-child { border-bottom: none; }
+      .nav a::after { display: none; }
+      .about__features { grid-template-columns: 1fr; }
+      .footer__inner { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 18px; }
+      .section { padding: 55px 0; }
+      .hero { padding: 50px 0 70px; }
+      .hero__actions { flex-direction: column; align-items: stretch; }
+      .btn { width: 100%; }
+      .service-card { padding: 22px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       ШАПКА САЙТА
+  ============================================================= -->
+  <header class="header">
+    <div class="header__inner">
+
+      <!-- Логотип: монограмма V·L·M (три имени) + три дуги прикосновения -->
+      <a href="#home" class="logo" aria-label="VaLaMa — на главную">
+        <svg class="logo__icon" width="46" height="42" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Монограмма Va·La·Ma -->
+          <text x="60" y="40" text-anchor="middle" font-family="Cormorant, Georgia, serif" font-size="24" font-weight="600" fill="#3E4A3D" letter-spacing="1">V·L·M</text>
+          <!-- Три дуги: три имени и прикосновение (массаж) -->
+          <path d="M 44 62 Q 60 54 76 62" stroke="#D9B8B0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M 34 76 Q 60 64 86 76" stroke="#C9A96E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M 24 90 Q 60 75 96 90" stroke="#3E4A3D" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="logo__text">
+          <span class="logo__name">VaLaMa</span>
+          <span class="logo__tagline">Косметология · Массаж</span>
+        </div>
+      </a>
+
+      <!-- Навигация -->
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#home">Главная</a>
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================= -->
+    <section class="hero" id="home">
+      <div class="hero__inner">
+        <div class="hero__text-content">
+          <span class="hero__label">Воронеж · Косметология и массаж</span>
+          <h1 class="hero__title">Красота и забота<br>о вашем теле</h1>
+          <p class="hero__text">
+            Индивидуальный подход в эстетической косметологии и телесном массаже.
+            Помогаю коже сиять, а телу — чувствовать лёгкость.
+          </p>
+          <div class="hero__actions">
+            <a href="#services" class="btn btn--primary">Смотреть услуги</a>
+            <a href="#contacts" class="btn btn--outline">Связаться</a>
+          </div>
+        </div>
+
+        <!-- ФОТО МАСТЕРА -->
+        <div class="hero__visual">
+            <img src="foto_mastera.png" alt="Марина Алёхина — косметолог и массажист" 
+     style="width:80%; border-radius:200px 200px 20px 20px; box-shadow:var(--shadow);">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         О НАС
+    ============================================================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about__inner">
+
+          <!-- ТАКЖЕ ФОТО МАСТЕРА -->
+          <img src="foto_mastera_2.jpeg" alt="Марина Алёхина - косметолог и массажист" 
+     style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
+
+          <div class="about__text">
+            <h2>О мастере</h2>
+            <p>
+              Меня зовут <strong>Марина Алёхина</strong> — Я специалист с медицинским образованием,
+			  работаю в сфере логопедического и миофункционального массажа.
+            </p>
+            <p>
+              Мой путь в логопедию начался с работы массажистом-косметологом.
+			  Увидев впечатляющие результаты миофасциального массажа,
+			  я решила углубить знания и прошла обучение логопедическому массажу лица с миофункциональным подходом.
+            </p>
+			<p>
+              Медицинское образование помогает мне видеть причину нарушения, а не только следствие.
+			  Бережно и эффективно помогаю запустить речь и нормализовать работу артикуляционного аппарата.
+            </p>
+			<h2>Образование</h2>
+			<p>
+			Международный институт речевой патологии г. Москва
+			Медицинский институт реабилитации и косметологии г. Москва
+			</p>
+			<h2>Опыт</h2>
+			<p>
+			ООО Клиника красоты и здоровья
+			</p>
+            <p>
+              Принимаю по адресу: <strong>г. Воронеж, ул. Пеше-Стрелецкая, 115</strong>.
+              Принимаю у себя, а также возможен выезд к клиенту.
+            </p>
+
+            <ul class="about__features">
+              <li>Индивидуальный подход</li>
+              <li>Профессиональная косметика</li>
+              <li>Опыт работы в клинике - 2 года</li>
+              <li>Выезд к клиенту</li>
+			  <li>Принимает у себя</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         УСЛУГИ чекать актуальные цены и услуги
+    ============================================================= -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <h2 class="section__title">Услуги и цены</h2>
+        <p class="section__subtitle">
+          Полный спектр процедур для лица и тела. Точную стоимость уточняйте
+          по телефону — она зависит от объёма и индивидуальных особенностей.
+        </p>
+
+        <div class="services__group">
+          <h3 class="services__group-title">Косметология</h3>
+          <div class="services__grid">
+
+            <article class="service-card">
+              <h4 class="service-card__name">Консультация косметолога</h4>
+              <p class="service-card__desc">Диагностика кожи, подбор ухода и программы процедур.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">по договоренности</span>
+                <span class="service-card__time"></span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Чистка лица</h4>
+              <p class="service-card__desc">Глубокое очищение пор, удаление загрязнений, уход после.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Пилинг</h4>
+              <p class="service-card__desc">Обновление кожи, выравнивание тона и текстуры.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">45 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Уход за лицом</h4>
+              <p class="service-card__desc">Комплексный уход по типу кожи с профессиональной косметикой.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 3 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Миофасциальный массаж лица</h4>
+              <p class="service-card__desc">Улучшение тонуса, лимфодренаж, естественное сияние кожи.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+			
+			  <article class="service-card">
+              <h4 class="service-card__name">Плазменное омоложение лица</h4>
+              <p class="service-card__desc">Выравнивание рельефа, сокращение морщин и стимулирование естественной выработки коллагена.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 4 000 ₽</span>
+                <span class="service-card__time"></span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">RF-лифтинг</h4>
+              <p class="service-card__desc">Аппаратная методика подтяжки кожи, стимуляция коллагена.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 3 000 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Массаж гуаша</h4>
+              <p class="service-card__desc">Скульптурный массаж лица нефритовым скребком.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+			
+			<article class="service-card">
+              <h4 class="service-card__name">Лифтинг-массаж</h4>
+              <p class="service-card__desc">подтяжка овала лица, повышение упругости и эластичности и моделирование контура лица</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="services__group">
+          <h3 class="services__group-title">Массаж тела</h3>
+          <div class="services__grid">
+
+            <article class="service-card">
+              <h4 class="service-card__name">Классический массаж</h4>
+              <p class="service-card__desc">Общий массаж тела для расслабления и тонуса мышц.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Лечебно-оздоровительный массаж</h4>
+              <p class="service-card__desc">Глубокая проработка спазмов и триггерных точек, снятие тяжести, зажимов и скованности в мышцах.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 3 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Аппаратный массаж</h4>
+              <p class="service-card__desc">Массаж с использованием профессионального оборудования.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 1 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Стоун-массаж</h4>
+              <p class="service-card__desc">Массаж горячими камнями для глубокого расслабления.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 3 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Авторский массаж</h4>
+              <p class="service-card__desc">Индивидуальная программа по запросу клиента.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">80 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Детский массаж</h4>
+              <p class="service-card__desc">Мягкий массаж для детей, с учётом возрастных особенностей.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 1 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Лимфодренажный массаж</h4>
+              <p class="service-card__desc">Быстрое выведение лишней жидкости и застоя лимфы.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+			
+			<article class="service-card">
+              <h4 class="service-card__name">Лифтинг-массаж</h4>
+              <p class="service-card__desc">Подтяжка брылей и контура нижней трети, естественная альтернатива ботоксу и филлерам.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+			
+			<article class="service-card">
+              <h4 class="service-card__name">Массаж для расслабления мышц</h4>
+              <p class="service-card__desc">Полное снятие мышечных зажимов и спазмов, перезагрузка нервной системы и крепкий сон.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 000 ₽</span>
+                <span class="service-card__time">60 мин</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+		
+		<div class="services__group">
+          <h3 class="services__group-title">Логопед</h3>
+          <div class="services__grid">
+
+            <article class="service-card">
+              <h4 class="service-card__name">Логопедический массаж</h4>
+              <p class="service-card__desc">Интенсивная проработка речевого аппарата, мягкая стимуляция речевых зон, улучшение подвижности языка и губ.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Миофункциональная коррекция</h4>
+              <p class="service-card__desc">Формирование физиологического положения языка, снятие гипертонуса и укрепление слабых зон.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Логопедический массаж при дизартрии</h4>
+              <p class="service-card__desc">Снижение гиперсаливации и укрепление глотания, снятие спастики и укрепление вялых мышц.</p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <h4 class="service-card__name">Лого-фасциальный массаж</h4>
+              <p class="service-card__desc">Мягкое, физиологичное освобождение фасций, выравнивание осанки, прикуса и симметрии лица. </p>
+              <div class="service-card__footer">
+                <span class="service-card__price">от 2 500 ₽</span>
+                <span class="service-card__time">40 мин</span>
+              </div>
+            </article>
+			
+			</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ОТЗЫВЫ от клиентов
+    ============================================================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section__title">Отзывы</h2>
+        <p class="section__subtitle">Что говорят клиенты о процедурах и подходе.</p>
+
+        <div class="reviews__grid">
+
+          <article class="review-card">
+            <p class="review-card__text">
+              Все очень понравилось! Спина не болит! Спасибо 🙏
+            </p>
+            <div class="review-card__author">Антон</div>
+            <div class="review-card__source">Источник: ПРОФИ.РУ</div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-card__text">
+              Всё отлично)
+            </p>
+            <div class="review-card__author">Дмитрий</div>
+            <div class="review-card__source">Источник: ПРОФИ.РУ</div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-card__text">
+              Долго искали специалиста, который не побоится работать с особым ребенком. 
+			  И нашли Марину Алехину!Такого человека с добрым сердцем и знанием своего дела не найдете (поверьте моему опыту) золотые руки.
+            </p>
+            <div class="review-card__author">Галина Б.</div>
+            <div class="review-card__source">Источник: ЯндексКарты</div>
+          </article>
+		  
+		  <article class="review-card">
+            <p class="review-card__text">
+              Отличный, качественный массаж! После курса процедур прошли головные боли и головокружения, большое спасибо!
+            </p>
+            <div class="review-card__author">Елена Г.</div>
+            <div class="review-card__source">Источник: Zoon</div>
+          </article>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         КОНТАКТЫ
+    ============================================================= -->
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <p class="section__subtitle">
+          Записаться на процедуру или задать вопрос можно по телефону
+          или в мессенджерах.
+        </p>
+
+        <div class="contacts__inner">
+
+          <div>
+            <div class="contacts__item">
+              <div class="contacts__label">Адрес</div>
+              <div class="contacts__value">г. Воронеж, ул. Пеше-Стрелецкая, 115</div>
+            </div>
+
+            <div class="contacts__item">
+              <div class="contacts__label">Телефон</div>
+              <div class="contacts__value">
+                <a href="tel:+79587357187">+7 (958) 735-71-87</a>
+              </div>
+            </div>
+
+            <div class="contacts__item">
+              <div class="contacts__label">Режим работы</div>
+              <div class="contacts__value">По предварительной записи</div>
+            </div>
+
+            <div class="contacts__item">
+              <div class="contacts__label">Соцсети и мессенджеры</div>
+              <!-- ССЫЛКИ НА СТРАНИЦЫ -->
+              <div class="socials">
+                <a href="https://www.instagram.com/ma_valama?gwpx=MXBhZXN2ZzRxdDViYw==" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://vk.ru/alekhina.marina" target="_blank" rel="noopener">ВКонтакте</a>
+                <a href="https://t.me/ma_Valama" target="_blank" rel="noopener">Telegram</a>
+              </div>
+			  <div class="contacts__label">Соцсети и мессенджеры</div>
+              <!-- ССЫЛКА НА ТЕЛЕГРАММ КАНАЛ -->
+              <div class="socials">
+                <a href="https://t.me/alekhinamar" target="_blank" rel="noopener">TGКанал</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <iframe src="https://yandex.ru/map-widget/v1/?ll=39.149808%2C51.659405&z=16&pt=39.149808,51.659405,pm2rdm"
+        width="100%" height="100%" frameborder="0"
+        style="border-radius:20px; aspect-ratio:4/3; border:none;"></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       ПОДВАЛ
+  ============================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+
+        <div>
+          <!-- Логотип для тёмного фона: светлая монограмма + три дуги -->
+          <div class="logo" style="gap:12px;">
+            <svg width="42" height="38" viewBox="0 0 120 110" fill="none" aria-hidden="true">
+              <text x="60" y="40" text-anchor="middle" font-family="Cormorant, Georgia, serif" font-size="24" font-weight="600" fill="#F7F2EC" letter-spacing="1">V·L·M</text>
+              <path d="M 44 62 Q 60 54 76 62" stroke="#D9B8B0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path d="M 34 76 Q 60 64 86 76" stroke="#C9A96E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path d="M 24 90 Q 60 75 96 90" stroke="#F7F2EC" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".85"/>
+            </svg>
+            <div class="logo__text">
+              <span class="logo__name">VaLaMa</span>
+              <span class="logo__tagline">Косметология · Массаж</span>
+            </div>
+          </div>
+          <p class="footer__desc">
+            Косметология и массаж в Воронеже. Индивидуальный подход
+            и забота о вашей красоте и здоровье.
+          </p>
+        </div>
+
+        <div>
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="tel:+79587357187">+7 (958) 735-71-87</a></li>
+            <li>г. Воронеж,<br>ул. Пеше-Стрелецкая, 115</li>
+            <li><a href="https://www.instagram.com/ma_valama?gwpx=MXBhZXN2ZzRxdDViYw==" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://vk.ru/alekhina.marina" target="_blank" rel="noopener">ВКонтакте</a></li>
+            <li><a href="https://t.me/ma_Valama" target="_blank" rel="noopener">Telegram</a></li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer__bottom">
+        © <span id="year"></span> VaLaMa · Косметология и массаж. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================= -->
+    <!-- Кнопка "Наверх" -->
+  <button id="backToTop" class="back-to-top" aria-label="Вернуться наверх">↑</button>
+  <script>
+    const burger = document.getElementById('burger');
+    const nav    = document.getElementById('nav');
+
+    burger.addEventListener('click', function () {
+      const isOpen = nav.classList.toggle('is-open');
+      burger.classList.toggle('is-active', isOpen);
+      burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        nav.classList.remove('is-open');
+        burger.classList.remove('is-active');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+	    // ---------- 3. Кнопка "Наверх" ----------
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    // Показываем кнопку при скролле вниз на 400px
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 400) {
+        backToTopBtn.classList.add('show');
+      } else {
+        backToTopBtn.classList.remove('show');
+      }
+    });
+
+    // Плавный скролл наверх при клике
+    backToTopBtn.addEventListener('click', function() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+  </script>
+
+</body>
+</html>
